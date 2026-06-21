@@ -1,0 +1,99 @@
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\MirIgrushek.exe.config
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\MirIgrushek.exe
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\MirIgrushek.pdb
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\Npgsql.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\System.Buffers.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\System.Memory.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\System.ValueTuple.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\Npgsql.pdb
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\Npgsql.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\System.Buffers.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\System.Memory.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\bin\Debug\System.ValueTuple.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.csproj.AssemblyReference.cache
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.LoginForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.Properties.Resources.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.csproj.GenerateResource.cache
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.csproj.CoreCompileInputs.cache
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrus.BF593092.Up2Date
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.exe
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.pdb
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.exe.config
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.ItemsForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.ItemCard.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.ItemEditForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.OrderCard.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.OrderEditForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Вариант\Выполненое задание\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.OrdersForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.csproj.AssemblyReference.cache
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.exe.config
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\VelosipedDrive.ItemCard.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\VelosipedDrive.ItemEditForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\VelosipedDrive.ItemsForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\VelosipedDrive.LoginForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\VelosipedDrive.OrderEditForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\VelosipedDrive.OrdersForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.Properties.Resources.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.csproj.GenerateResource.cache
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.csproj.CoreCompileInputs.cache
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.exe
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.pdb
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\MirIgrushek.exe.config
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\MirIgrushek.exe
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\MirIgrushek.pdb
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\Npgsql.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\System.Buffers.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\System.Memory.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\System.ValueTuple.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\Npgsql.pdb
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\Npgsql.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\System.Buffers.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\System.Memory.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\bin\Debug\System.ValueTuple.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\VelosipedDrive.OrderCard.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Велосипеды\MirIgrushek\MirIgrushek\obj\Debug\MirIgrus.BF593092.Up2Date
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.csproj.AssemblyReference.cache
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.exe.config
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MebelOrg.ItemCard.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MebelOrg.ItemEditForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MebelOrg.ItemsForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MebelOrg.LoginForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MebelOrg.OrderEditForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MebelOrg.OrdersForm.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.Properties.Resources.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.csproj.GenerateResource.cache
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.csproj.CoreCompileInputs.cache
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.exe
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MirIgrushek.pdb
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\MirIgrushek.exe.config
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\MirIgrushek.exe
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\MirIgrushek.pdb
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\Npgsql.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\System.Buffers.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\System.Memory.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\System.ValueTuple.dll
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\Npgsql.pdb
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\Npgsql.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\System.Buffers.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\System.Memory.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\bin\Debug\System.ValueTuple.xml
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MebelOrg.OrderCard.resources
+C:\Users\Alexander\Desktop\ДЭМОЭКЗАМЕН\Мебель\MirIgrushek\MirIgrushek\obj\Debug\MirIgrus.BF593092.Up2Date
